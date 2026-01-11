@@ -1,0 +1,5 @@
+{
+  "name": "AirQualityIoT",
+  "description": "IoT Air Quality Monitoring System using Node.js, Fastify, MongoDB Time Series and React",
+  "requestFramePermissions": []
+}
