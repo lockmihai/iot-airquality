@@ -19,5 +19,8 @@ View your app in AI Studio: https://ai.studio/apps/drive/1-Lo0R0eIIYfn1FlffvN4lN
 
 AIzaSyDqhtiDHV-W_occJS0m4N3WuXVWWR1Wa3U
 
+mongodb+srv://stud:stud@cluster0.oaee9jl.mongodb.net/?appName=Cluster0
+
+
 3. Run the app:
    `npm run dev`
